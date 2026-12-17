@@ -162,7 +162,7 @@
 	<rule ref="Squiz.Functions.FunctionDuplicateArgument"/>
 	<rule ref="Squiz.Functions.LowercaseFunctionKeywords"/>
 
-	<rule rel="Squiz.Operators.ValidLogicalOperators"/>
+	<rule ref="Squiz.Operators.ValidLogicalOperators"/>
 
 	<rule ref="Squiz.PHP.CommentedOutCode"/>
 	<rule ref="Squiz.PHP.DisallowMultipleAssignments"/>
